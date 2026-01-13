@@ -1,0 +1,26 @@
+name: ClaudeMeter
+options:
+  bundleIdPrefix: com.claudemeter
+  deploymentTarget:
+    macOS: "13.0"
+  minimumXcodeGenVersion: "2.30"
+
+targets:
+  ClaudeMeter:
+    type: application
+    platform: macOS
+    sources:
+      - Sources
+    info:
+      path: Info.plist
+      properties:
+        LSUIElement: true
+        NSHighResolutionCapable: true
+    settings:
+      PRODUCT_BUNDLE_IDENTIFIER: com.claudemeter.app
+      PRODUCT_NAME: ClaudeMeter
+      SWIFT_VERSION: "5.9"
+      MACOSX_DEPLOYMENT_TARGET: "13.0"
+      INFOPLIST_FILE: Info.plist
+      CODE_SIGN_IDENTITY: "-"
+      CODE_SIGNING_REQUIRED: NO
